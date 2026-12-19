@@ -1,8 +1,14 @@
 ### Hello there! 👋
 
-I'm currently working on [noraneko](https://github.com/nyanrus/noraneko) !
+I'm currently working on [noraneko](https://github.com/f3liz-casa/noraneko) !
 
 Please feel free to ask me about my projects!
+
+| Where | What you'll find |
+|---|---|
+| [f3liz-casa](https://github.com/f3liz-casa) | My playground, including noraneko |
+| [sukhi-social](https://github.com/sukhi-social) | A warm, gentle social place |
+| [sara-panna](https://github.com/sara-panna) | Sara, a pipeline-first language |
 
 I'm native with Korean and Japanese.  
 Also English welcome!
